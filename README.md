@@ -190,12 +190,11 @@ Economic - The scope of this project necessitates spending as little as possible
 
 ### Braden
 
-Braden has experience with Python, C++, .NET, Azure, and React from Co-Ops at Midmark Corporation and ITW Food Equipment Group as well as through University courses, and is pursuing a B.S. in Computer Science and an M.Eng. in Artificial Intelligence through UC.
+TODO
 
 ### Isaac
 
-Isaac has experience with JavaScript, React, Python, C/C++, and Java from University courses and Co-Ops at Leonardo DRS and Missionary TECH Team, and is pursuing a B.S. and M.Eng. in Computer Science through UC.
-
+TODO
 
 ### Connor
 
@@ -213,11 +212,12 @@ One of the decisions that I think I was most proud of was the design of the ML M
 
 ### Braden Summary
 
-TODO
+Braden has experience with Python, C++, .NET, Azure, and React from Co-Ops at Midmark Corporation and ITW Food Equipment Group as well as through University courses, and is pursuing a B.S. in Computer Science and an M.Eng. in Artificial Intelligence through UC.
+
 
 ### Isaac Summary
 
-TODO
+Isaac has experience with JavaScript, React, Python, C/C++, and Java from University courses and Co-Ops at Leonardo DRS and Missionary TECH Team, and is pursuing a B.S. and M.Eng. in Computer Science through UC.
 
 ### Connor Summary
 
