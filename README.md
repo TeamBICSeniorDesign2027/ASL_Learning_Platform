@@ -186,11 +186,7 @@ Economic - The scope of this project necessitates spending as little as possible
 
 [Senior Design Final Presentation (PDF)](/presentation/senior_design_final_pres.pdf)
 
-# Self-Assessment Essay
-
-TODO 
-
-# Professional Biographies
+# Self-Assessment Essays
 
 ### Braden
 
@@ -203,9 +199,31 @@ Isaac has experience with JavaScript, React, Python, C/C++, and Java from Univer
 
 ### Connor
 
+For our projects, when it comes to dividing work, most of our work was first-come first-serve. If you were the first one to work on an assignment, you determine what part of it you could do, and you did (in your calculation) roughly a third of the work. Although it wasn't strictly regulated, it meant that we were doing roughly equal amounts of work. If you had time to do more, and if as a team we were running up pretty close to the due date you could do more to help ease the workload a bit. Sometimes when there were multiple assignments due on the same week, we would each take an assignment (e.g. I took Assignment 8, and Braden and Isaac each took half of Assignment 9). As we start working directly on the project, our plan is to maintain a prioritized task list (similar to a Scrum backlog) such that as we have time to work on the project we can pick up a new task from the top. 
+
+For making decisions, most of our core decisions were made at team meetings. Although we didn't have meetings as often as it was recommended, we often waited until a significant moment (such as during our design stretch) where we met and consolidated each of our visions for what the project would look like to a single defined vision. Occasionally we would talk to each other during before and after class started for quick questions, or we would also shoot a text in the group chat if we wanted feedback but not urgently. 
+
+I feel that I grew significantly this semester. Working on a team project like this teaches a lot about communication, collaboration, the significance of planning and designing before doing, and discipline. Communication I feel was one of the things that I tried to work on the most, as I've been in previous team projects where our communication (including my own) wasn't as great and our results suffered. So this time around, I made sure to shoot a quick text about things like completing an assignment or small decisions I made even if part of me felt it wasn't necessary. It was also an exercise in collaboration, where I put a bit more effort into making sure I'm not working on the entire project alone. 
+
+One of the decisions that I think I was most proud of was the design of the ML Model component in Design D0. I'm sure part of it was that I did it mostly my own (while my teammates worked on D1), but fleshing out what we thought was the most important component and illuminating what the functionality of the app would actually be like felt pretty good. A decision I think I would think about a little more could be the underlying framework we use for hosting the model. I chose TensorFlow because I gained more experience with that than PyTorch in my Deep Learning class, but near the end of that class I was struggling with TensorFlow a bit when PyTorch had features that would've made the tasks easier. It may depend on the models that we find (e.g. if we find a TensorFlow model then we'll have to use TensorFlow), but doing a bit more research on what we want to do and what each framework offers would be useful. And lastly, and most ironically, the decisions that I'm least certain about is the ML Model. It depends a lot on what we can find and how we can make it work, but it's make or break for our project if the ML Model doesn't work. I'm not exactly sure how the models that we find get imported and if they're already trained or if they require training. If they require training, that could set us back weeks, and if the models are too heavy, that could lead us to fail our Nonfunctional Requirements and make our app more burdensome than helpful.  
+
+
+
+# Professional Biographies
+
+### Braden Summary
+
+TODO
+
+### Isaac Summary
+
+TODO
+
+### Connor Summary
+
 Connor has experience with C++, Python, and JavaScript from University courses, and gained experience with Go, React, Docker, Git, Kubernetes, Agile Scrum, Power BI, and other tools from Co-Ops at Honda and Radiance Technologies. 
 
-#### Also see: 
+#### Full Biographies: 
  - [Braden Professional Biography](/docs/professional_bios/Monnin_Professional_Biography.md)
  - [Isaac Professional Biography](/docs/professional_bios/isaac-dowdy-bio.md)
  - [Connor Professional Biography](/docs/professional_bios/connor_prof_bio.md)
@@ -216,9 +234,149 @@ There have been no expenses to date, nor donated items.
 
 # Appendix
 
-TODO - meeting notes
+### Meeting Notes
+
+#### 9/9/26 Meeting Minutes
+
+##### Attendance
+
+All three team members  
+
+##### Purpose
+
+Narrow down project topics and begin talking about advisor ideas  
+
+##### Results
+
+We narrowed down to ASL to text translator framed as a tool to help people learn ASL (see topic statement)  
+
+Runner up ideas include the Scheduler, or interactive calendar. Framed as an improvement to when2meet.com, it could move commitments around dynamically if plans change, would need integration with existing calendars (outlook, google, apple), maybe include AI optimizations by learning other people's calendars when something would be best to schedule, can create plans considering others class schedules, and could potentially read from Discord/Slack to dynamically update calendars based on messages. These were all possible ideas, and not features, but IIRC none of us were super stoked about it as it didn't really stand out compared to existing applications  
+
+Another runner up idea was campus navigation, which would help people find their classes and find the best route between buildings, but the bearcat app / my bearcat network already has a tool to traverse buildings, and it would be very difficult to traverse between classes as it would either be scraping building plans or tediously walking around buildings, plus it would be difficult to deal with construction or changing routes or rooms moving and that kind of stuff, so it was bumped down
+
+the budgeting app and skill gap app (take in resume or curriculum, scan local job listings, and determine what skills you should work on or how to improve your resume to better improve your job listings) was also notable, but we would have to compete with chatgpt in terms of functionality so it wouldn't be much of an improvement to something. 
+
+over the next week we'll separately research and investigate advisors, then share via text what our ideas were then start reaching out, one at a time
+
+
+(taken by connor on 9/16)
+
+--- 
+
+#### 10/7/26 Meeting Minutes
+
+##### Attendance
+
+Braden, Connor, Isaac
+
+##### Purpose
+
+Talk about Assignment 5 (high level design), and start planning for Assignment 6 (due tomorrow) and Assignment 7 (due next Wednesday 10/14/126) (both detailed system design)
+
+
+##### Decisions
+
+ - Assignment 5
+   - We combined the components in A5 from 9 to 5 (Video Capture, Input Processing, ML Model, Results Processing, and Feedback/UI)
+     - This will reduce future workload, and simplify the components that were pretty similar
+   - ML model may need enough development to be considered internal
+     - Braden said he found some models, but they may not have everything that we need, so we may need to augment them
+     - don't want too many of our components to be external. currently 2/5
+ - Design
+   - try to use existing ML model if possible - haven't found one that 100% what we want - e.g. max 250 ASL signs
+   - MediaPipe - library/framework for hand tracker, some models that utilize it
+     - html5 media devices api as input
+   - web assembly - we can use this for higher processing for web browser stuff
+   - we are settling on web browser for finalized deployment
+     - don't have to worry about confusing OS system calls, don't have to sacrifice portability, seems to be relatively straightforward in terms of video capture, fits well into a client/server approach, gives us options in terms of either all javascript, or javascript and some backend (e.g. python)
+   - PWA - multithreaded web app in browser - offline local application without .exe
+   - github pages link to download everything and run on device - serverless
+   - probably don't need to deploy it in cloud ever unless we love the result
+
+##### Tasks
+
+ - Assignments 6 
+   - for A6, ML Model component is best
+     - it will probably have a data component and algorithms that are asked by the assignment
+   - I can do ML model by tomorrow
+   - Isaac has some time in hte evening if i don't finish
+   - Braden can help a little with research
+   - get into submittable but not perfect state by tomorrow
+ - Assignment 7
+   - Braden can do send feedback and Isaac can do results processing
+     - these assignments are not strict
+   - I will continue to polish/expand ML Model
+   - for external components - last, and whoever finishes their components first will do those
+   - aim to finish A7 stuff by next wednesday
+     - meet around same time
+ - Aurisano
+   - we talk to Aurisano a little a week after next week (10/21/26, ~220pm), and meet her and potentially schedule a meeting
+     - office hours are right after class monday/wednesday
+     - class is UI
+ - Other tasks
+   - i can fix the interfaces table for v2 - but low priority
+   - i can create a github org and migrate repo to their - sometime soon
+   
+
+--- 
+
+#### 10/21/26 Meeting Minutes
+
+(Note: filled out on 11/18/26)
+
+##### Attendance
+
+Braden, Connor, Isaac, Dr. Aurisano
+
+##### Purpose
+
+Introduce ourselves to Dr. Aurisano and give an overview and a bit of feedback on our project idea
+
+##### Decisions
+
+In order to have it so the workload is relatively split up so that everyone gets a little bit of progress, we can maintain a prioritized to-do list. We itemize what we need to do for the project into a list of tasks, and organize the list so that the highest priority is at the top of the list. Then as we finish tasks, we communicate, then we pick a task closer to the top of the list. 
+
+Aurisano is a fan of our project. It reminded her of [GestureGPT](https://arxiv.org/pdf/2310.12821), which is a model that can understand human gestures from a webcam and can translate those gestures to controls within an application (e.g. swiping to go to the next slide in a presentation). 
+
+##### Tasks
+
+Maybe, if our workload lightens up, we can begin constructing that prioritized task list.
+
+--- 
+
+#### 11/18/26 Meeting Minutes
+
+(Note: filled out on 12/1/26)
+
+##### Attendance
+
+Braden, Connor, Isaac, Dr. Aurisano
+
+##### Purpose
+
+Get feedback from Aurisano on our final presentation.
+
+##### Decisions
+
+We will (immediately after this meeting), record a video on MS Teams to submit with Assignments 12 and 13. 
+
+##### Tasks
+
+See /presentation/Advisor_Feedback.md, but the core follow-up tasks were to stress the expanded access of learning ASL in our presentation, to emphasize the multi-model setup of the application in our presentation, and to be weary as we approach with a convoluted division of work that there may be difficulties in communication and long wait-times as tasks are split up and divided amongst team members. 
+
+
+
+### Hours
 
 See individual design notebooks for evidence of individual hours.
+
+| Assignmnet | Braden | Isaac | Connor |
+| ---------- | ------ | ----- | ------ |
+| Assignment | HOURS | HOURS | HOURS |
+
+**Braden Total:**
+**Isaac Total:**
+**Connor Total:**
 
 ### Links and References
  - [GitHub](https://github.com/TeamBICSeniorDesign2027/ASL_Learning_Platform)

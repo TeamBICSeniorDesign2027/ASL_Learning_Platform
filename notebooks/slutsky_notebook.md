@@ -3,7 +3,7 @@
 
 **Total Hours:** 46    
 
-2+2+4+2+0+3+8+4+7+4+0+4+6
+Check: 2+2+4+2+0+3+8+4+7+4+0+4+6  
 
 # Summary Paragraph
 
@@ -13,17 +13,15 @@ In total I dedicated about 46 hours on various senior design assignments. The fi
 
 # Week 14 11/23/26 - 11/29/26
 
-## Tasks
+(Note: Completed on 12/1/26)
 
-## Decisions
+**Tasks:** Isaac reached out for advisor feedback for Assignment 15, so I just had to wait for the response and submit. I also believe I continued working on Assignment 14
 
-**Hours:** 
+**Decisions:** None
 
-**Blockers:** 
+**Hours:**  0
 
-Assignment #15 Project Advisor Assessments due Wednesday 11/25/26
-
-
+**Blockers:** None
 
 
 
@@ -32,13 +30,9 @@ Assignment #15 Project Advisor Assessments due Wednesday 11/25/26
 
 # Week 13 11/16/26 - 11/22/26
 
-## Tasks
+**Tasks:** make presentation with team, record video with team, get advisor feedback with team, start on assignment 14 (due in Week 15), fill out advisor_feedback.md, finish run_sheet.md, put video and slides on sheets
 
-make presentation with team, record video with team, get advisor feedback with team, start on assignment 14 (due in Week 15), fill out advisor_feedback.md, finish run_sheet.md, put video and slides on sheets
-
-## Decisions
-
-Not really any this week, besides being receptive to the feedback. We mostly are reviewing a lot of our past decisions. 
+**Decisions:** Not really any this week, besides being receptive to the feedback. We mostly are reviewing a lot of our past decisions. 
 
 **Hours:** 6
 
@@ -52,13 +46,9 @@ Not really any this week, besides being receptive to the feedback. We mostly are
 
 (Note: Created on 11/19)
 
-## Tasks
+**Tasks:** Contributions to the ethics statement - privacy summary, security summary, and self audit. Also got started on the powerpoint and the run sheet for assignments 12 and 13. 
 
-Contributions to the ethics statement - privacy summary, security summary, and self audit. Also got started on the powerpoint and the run sheet for assignments 12 and 13. 
-
-## Decisions
-
-None really, all of these were reiterating what we've already done. 
+**Decisions:** None really, all of these were reiterating what we've already done. 
 
 **Hours:** 4
 
@@ -73,13 +63,9 @@ None really, all of these were reiterating what we've already done.
 
 (Note: Created on 11/19)
 
-## Tasks
+**Tasks:** none this week
 
-none this week
-
-## Decisions
-
-only as it pertained to the test plan, mostly small ones
+**Decisions:** only as it pertained to the test plan, mostly small ones
 
 **Hours:** 0
 
@@ -92,13 +78,9 @@ only as it pertained to the test plan, mostly small ones
 
 (Note: Created on 11/19)
 
-## Tasks
+**Tasks:** Finalized task list, got started on test plan (mostly the test cases)
 
-Finalized task list, got started on test plan (mostly the test cases)
-
-## Decisions
-
-Most of my decisions this week were the small decisions when doing the test plan, in terms of how to break up the tests.
+**Decisions:** Most of my decisions this week were the small decisions when doing the test plan, in terms of how to break up the tests.
 
 **Hours:** 4
 
@@ -113,13 +95,9 @@ Most of my decisions this week were the small decisions when doing the test plan
 
 (Note: Created on 11/19)
 
-## Tasks
+**Tasks:** assignment 8
 
-assignment 8
-
-## Decisions
-
-I do assignment 8, and other two work on A9 together. For the task list, many small decisions and inferences were made in regards to how to go about development of the project, such as what the tasks are, what to do first, what the milestones were, roughly when we should be testing, etc.
+**Decisions:** I do assignment 8, and other two work on A9 together. For the task list, many small decisions and inferences were made in regards to how to go about development of the project, such as what the tasks are, what to do first, what the milestones were, roughly when we should be testing, etc.
 
 **Hours:** 7
 
@@ -132,13 +110,9 @@ I do assignment 8, and other two work on A9 together. For the task list, many sm
 
 (Note: Created on 11/19)
 
-## Tasks
+**Tasks:** D2 - external components, edge cases, and design rationale. Also retrieved peer review
 
-D2 - external components, edge cases, and design rationale. Also retrieved peer review
-
-## Decisions
-
-Our big decisions were in the design rationale - Python backend, React frontend, TensorFlow ML framework, Azure as possible cloud deployment, web application architecture, and MediaPipe to process landmarks. And also what the results processing and return feedback interfaces were. 
+**Decisions:** Our big decisions were in the design rationale - Python backend, React frontend, TensorFlow ML framework, Azure as possible cloud deployment, web application architecture, and MediaPipe to process landmarks. And also what the results processing and return feedback interfaces were. 
 
 **Hours:** 4
 
@@ -153,13 +127,9 @@ Our big decisions were in the design rationale - Python backend, React frontend,
 
 (Note: Created on 11/18)
 
-## Tasks
+**Tasks:** system design meeting on 10/7/26, work on d1
 
-system design meeting on 10/7/26, work on d1
-
-## Decisions
-
-From the meeting, we decided we should simplify our diagram because a lot of the components were too similar. From D1, I (with some input) fleshed out the ML model - we will probably find a pretrained model online somewhere. We will also probably implement it as a background service in Python. 
+**Decisions:** From the meeting, we decided we should simplify our diagram because a lot of the components were too similar. From D1, I (with some input) fleshed out the ML model - we will probably find a pretrained model online somewhere. We will also probably implement it as a background service in Python. 
 
 **Hours:** 8
 
@@ -173,13 +143,9 @@ From the meeting, we decided we should simplify our diagram because a lot of the
 
 (Note: Created on 11/18)
 
-## Tasks
+**Tasks:** Work on high-level system design d0. I was in charge of the interface table. 
 
-Work on high-level system design d0. I was in charge of the interface table. 
-
-## Decisions
-
-Our biggest one was the draft of our system architecture components. We also did the interface specifications, dataflow diagram, and architecture pattern, and decision log. 
+**Decisions:** Our biggest one was the draft of our system architecture components. We also did the interface specifications, dataflow diagram, and architecture pattern, and decision log. 
 
 **Hours:** 3
 
@@ -193,13 +159,9 @@ Our biggest one was the draft of our system architecture components. We also did
 
 (Note: Created on 11/18)
 
-## Tasks
+**Tasks:** I introduced myself to Aurisano on 9/23
 
-I introduced myself to Aurisano on 9/23
-
-## Decisions
-
-None
+**Decisions:** None
 
 **Hours:** 0
 
@@ -214,13 +176,9 @@ None
 
 (Note: Created on 11/18)
 
-## Tasks
+**Tasks:** individual constraints essay, copy team contract to github, start design notebook for 9/9 meeting notes 
 
-individual constraints essay, copy team contract to github, start design notebook for 9/9 meeting notes 
-
-## Decisions
-
-aurisano agreed to our team contract and to be our advisor
+**Decisions:** aurisano agreed to our team contract and to be our advisor
 
 **Hours:** 2
 
@@ -234,13 +192,9 @@ aurisano agreed to our team contract and to be our advisor
 
 (Note: Created on 11/18)
 
-## Tasks
+**Tasks:** Idea generation meeting, team contract draft (in Word), advisor brainstorming
 
-Idea generation meeting, team contract draft (in Word), advisor brainstorming
-
-## Decisions
-
-We go with ASL to Text translator idea, We reach out to Aurisano as our first choice for advisor. 
+**Decisions:** We go with ASL to Text translator idea, We reach out to Aurisano as our first choice for advisor. 
 
 **Hours:** 4
 
@@ -254,13 +208,9 @@ We go with ASL to Text translator idea, We reach out to Aurisano as our first ch
 
 (Note: Created on 11/18)
 
-## Tasks
+**Tasks:** Professional biography, repository created, start project_description.md
 
-Professional biography, repository created, start project_description.md
-
-## Decisions
-
-Recruit Braden in class, include him on the idea generation task
+**Decisions:** Recruit Braden in class, include him on the idea generation task
 
 **Hours:** 2 
 
@@ -272,13 +222,9 @@ Recruit Braden in class, include him on the idea generation task
 
 (Note: Created on 11/18)
 
-## Tasks
+**Tasks:** Created a discussion board post to find a team, ,eet Isaac, join his team, and communicate with him about how to go about idea generation  
 
-Created a discussion board post to find a team, ,eet Isaac, join his team, and communicate with him about how to go about idea generation
-
-## Decisions
-
-Each of us create ideas separately, then next week we exchange and evaluate / follow-up about our ideas
+**Decisions:** Each of us create ideas separately, then next week we exchange and evaluate / follow-up about our ideas  
 
 **Hours:** 2  
 
