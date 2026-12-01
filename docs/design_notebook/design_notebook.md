@@ -20,6 +20,8 @@ TDL - overall design notebook
 
 Assignment #15 Project Advisor Assessments due Wednesday 11/25/26
 
+we got our evaluation in on wednesday
+
 # Week 13 11/16/26 - 11/22/26
 
 Assignment 13 Team Oral Presentation, Recorded Video, and Peer Reviews due Wednesday 11/18/26
@@ -32,6 +34,29 @@ connor - assignment 14 11/17/26
 
 comms
 11/16/26 - plan advisor feedback meeting, recording video, book room
+
+
+## 11/18/26 Meeting Minutes
+
+(Note: filled out on 12/1/26)
+
+### Attendance
+
+Braden, Connor, Isaac, Dr. Aurisano
+
+### Purpose
+
+Get feedback from Aurisano on our final presentation.
+
+### Decisions
+
+We will (immediately after this meeting), record a video on MS Teams to submit with Assignments 12 and 13. 
+
+### Tasks
+
+See /presentation/Advisor_Feedback.md, but the core follow-up tasks were to stress the expanded access of learning ASL in our presentation, to emphasize the multi-model setup of the application in our presentation, and to be weary as we approach with a convoluted division of work that there may be difficulties in communication and long wait-times as tasks are split up and divided amongst team members.  
+
+
 
 # Week 12 11/9/26 - 11/15/26
 
