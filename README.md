@@ -194,7 +194,7 @@ TODO
 
 ### Braden
 
-TODO
+Braden has experience with Python, C++, .NET, Azure, and React from Co-Ops at Midmark Corporation and ITW Food Equipment Group as well as through University courses, and is pursuing a B.S. in Computer Science and an M.Eng. in Artificial Intelligence through UC.
 
 ### Isaac
 
