@@ -198,13 +198,13 @@ TODO
 
 ### Connor
 
-For our projects, when it comes to dividing work, most of our work was first-come first-serve. If you were the first one to work on an assignment, you determine what part of it you could do, and you did (in your calculation) roughly a third of the work. Although it wasn't strictly regulated, it meant that we were doing roughly equal amounts of work. If you had time to do more, and if as a team we were running up pretty close to the due date you could do more to help ease the workload a bit. Sometimes when there were multiple assignments due on the same week, we would each take an assignment (e.g. I took Assignment 8, and Braden and Isaac each took half of Assignment 9). As we start working directly on the project, our plan is to maintain a prioritized task list (similar to a Scrum backlog) such that as we have time to work on the project we can pick up a new task from the top. 
+For our projects, when it comes to dividing work, most of our work was first-come first-serve. If you were the first one to work on an assignment, you determine what part of it you could do, and you did (in your calculation) roughly a third of the work. Although it wasn't strictly regulated, it meant that we were doing roughly equal amounts of work. If you had time to do more, and if as a team we were running up pretty close to the due date, you could do more to help ease the workload a bit. Sometimes when there were multiple assignments due on the same week, we would each take an assignment (e.g. I took Assignment 8, and Braden and Isaac each took half of Assignment 9). As we start working directly on the project, our plan is to maintain a prioritized task list (similar to a Scrum backlog) such that as we have time to work on the project we can pick up a new task from the top. This should help as we each have busy schedules next semester. 
 
-For making decisions, most of our core decisions were made at team meetings. Although we didn't have meetings as often as it was recommended, we often waited until a significant moment (such as during our design stretch) where we met and consolidated each of our visions for what the project would look like to a single defined vision. Occasionally we would talk to each other during before and after class started for quick questions, or we would also shoot a text in the group chat if we wanted feedback but not urgently. 
+For making decisions, most of our core decisions were made at team meetings. Although we didn't have meetings as often as it was recommended, we often waited until a significant moment (such as during our design stretch) where we met and consolidated each of our visions for what the project would look like to a single defined vision. So, instead of meeting frequently to make small decisions, we would meet infrequently but make large, impactful decisions. Occasionally, if we needed input on small decisions, we would talk to each other before and after class started for quick questions, or we would also shoot a text in the group chat if we wanted feedback but not urgently. 
 
-I feel that I grew significantly this semester. Working on a team project like this teaches a lot about communication, collaboration, the significance of planning and designing before doing, and discipline. Communication I feel was one of the things that I tried to work on the most, as I've been in previous team projects where our communication (including my own) wasn't as great and our results suffered. So this time around, I made sure to shoot a quick text about things like completing an assignment or small decisions I made even if part of me felt it wasn't necessary. It was also an exercise in collaboration, where I put a bit more effort into making sure I'm not working on the entire project alone. 
+I feel that I grew significantly this semester. Working on a team project like this teaches a lot about communication, collaboration, the significance of planning and designing before doing, and discipline. Communication I feel was one of the things that I tried to work on the most, as I've been in previous team projects where our communication (including my own) wasn't as great and our results suffered. So this time around, I made sure to do things like shoot a quick text about completing an assignment or small decisions, even if part of me felt it wasn't necessary. It was also an exercise in collaboration, where I put a bit more effort into making sure I'm not working on the entire project alone, and that we're each pulling our weight (though I feel this team in particular was easy to work with in that regard). 
 
-One of the decisions that I think I was most proud of was the design of the ML Model component in Design D0. I'm sure part of it was that I did it mostly my own (while my teammates worked on D1), but fleshing out what we thought was the most important component and illuminating what the functionality of the app would actually be like felt pretty good. A decision I think I would think about a little more could be the underlying framework we use for hosting the model. I chose TensorFlow because I gained more experience with that than PyTorch in my Deep Learning class, but near the end of that class I was struggling with TensorFlow a bit when PyTorch had features that would've made the tasks easier. It may depend on the models that we find (e.g. if we find a TensorFlow model then we'll have to use TensorFlow), but doing a bit more research on what we want to do and what each framework offers would be useful. And lastly, and most ironically, the decisions that I'm least certain about is the ML Model. It depends a lot on what we can find and how we can make it work, but it's make or break for our project if the ML Model doesn't work. I'm not exactly sure how the models that we find get imported and if they're already trained or if they require training. If they require training, that could set us back weeks, and if the models are too heavy, that could lead us to fail our Nonfunctional Requirements and make our app more burdensome than helpful.  
+One of the decisions that I think I was most proud of was the design of the ML Model component in Design D1. I'm sure part of it was that I did it mostly my own (while my teammates worked on D2), but fleshing out what we thought was the most important component and illuminating what the functionality of the app would actually be like felt pretty good. A decision I think I would think about a little more could be the underlying framework we use for hosting the model. I chose TensorFlow because I gained more experience with that than PyTorch in my Deep Learning class, but near the end of that class I was struggling with TensorFlow a bit when PyTorch had features that would've made the tasks easier. It may depend on the models that we find (e.g. if we find a TensorFlow model then we'll have to use TensorFlow), but doing a bit more research on what we want to do and what each framework offers would be useful. And lastly, and most ironically, the decisions that I'm least certain about is the ML Model. It depends a lot on what we can find and how we can make it work, but it's make or break for our project if the ML Model doesn't work as expected. I'm not exactly sure how the models that we find get imported and if they're already trained or if they require training. If they require training, that could set us back weeks, and if the models are too heavy, that could lead us to fail our Nonfunctional Requirements and make our app more burdensome than helpful.  
 
 
 
@@ -370,13 +370,32 @@ See /presentation/Advisor_Feedback.md, but the core follow-up tasks were to stre
 
 See individual design notebooks for evidence of individual hours.
 
-| Assignmnet | Braden | Isaac | Connor |
-| ---------- | ------ | ----- | ------ |
-| Assignment | HOURS | HOURS | HOURS |
+| Task | Braden | Isaac | Connor |
+| ---------- | ------ | ----- | ------ | 
+| Reach out to Form Team | TODO | TODO | 2 |
+| Assignment 1 - Professional Bio | TODO | TODO | 2 |
+| Idea Generation Meeting 9/9/26 | TODO | TODO | 2 |
+| Assignment 2 - Team Formation/Project Description | TODO | TODO | 2 |
+| Assignment 3 - Advisor/Constraints Essay | TODO | TODO | 2 |
+| Assignment 4 - User Stories | TODO | TODO | 0 |
+| Assignment 5 - D0 | TODO | TODO | 3 |
+| Assignment 6 - D1 | TODO | TODO | 6 |
+| System Design Meeting 10/7/26 | TODO | TODO | 2 |
+| Assignment 7 - D2 + Peer Review | TODO | TODO | 4 |
+| Assignment 8 - Task List | TODO | TODO | 8 |
+| Meeting with Aurisano 10/21/26 | TODO | TODO | 1 |
+| Assignment 9 - Req Doc / Tech Spec | TODO | TODO | 0 |
+| Assignment 10 - Test Plan | TODO | TODO | 2 |
+| Assignment 11 - Ethics Statement | TODO | TODO | 4 |
+| Assignment 12/13 - Presentation | TODO | TODO | 5 |
+| Present to Advisor Meeting - 11/18/26 | TODO | TODO | 1 |
+| Assignment 15 - Advisor Feedback | TODO | TODO | 0 |  
 
-**Braden Total:**
-**Isaac Total:**
-**Connor Total:**
+
+
+**Braden Total:**        
+**Isaac Total:**       
+**Connor Total:** 46 Hours
 
 ### Links and References
  - [GitHub](https://github.com/TeamBICSeniorDesign2027/ASL_Learning_Platform)

@@ -7,7 +7,7 @@ Check: 2+2+4+2+0+3+8+4+7+4+0+4+6
 
 # Summary Paragraph
 
-In total I dedicated about 46 hours on various senior design assignments. The first four weeks were were mostly dedicated to team building, figuring out our project idea, and connecting to an advisor. After that, several weeks were dedicated to designing the system corresponding to our project idea. And lastly, several weeks were dedicated to the remaining filler elements or project management of the project - test plans, task list and milestones, requirements document and technical specification, ethics statement, and a presentation and feedback session.
+In total I dedicated about 46 hours mostly on various senior design assignments. The first four weeks were were mostly dedicated to team building, figuring out our project idea, and connecting to an advisor. I made the initial post on the discussion board and came up with the idea generation exercise. After that, the next 4 weeks were dedicated to designing the system corresponding to our project idea. I had contributions in D0, D1, and D2, but my biggest contribution was D1 the outline of the ML Model. And lastly, the remaining 6 weeks were dedicated to the following miscellaneous / project management elements of the project - test plans, task list and milestones, requirements document and technical specification, ethics statement, and a presentation and feedback session. I did about a third of the test plan, the task list and milestones, about a third of the ethics statement, and about a third of the presentation and last summary weeks. 
 
 
 
@@ -15,7 +15,7 @@ In total I dedicated about 46 hours on various senior design assignments. The fi
 
 (Note: Completed on 12/1/26)
 
-**Tasks:** Isaac reached out for advisor feedback for Assignment 15, so I just had to wait for the response and submit. I also believe I continued working on Assignment 14
+**Tasks:** Isaac reached out for advisor feedback for Assignment 15, so I just had to wait for the response and submit. I also believe I continued working on Assignment 14.
 
 **Decisions:** None
 
@@ -30,7 +30,7 @@ In total I dedicated about 46 hours on various senior design assignments. The fi
 
 # Week 13 11/16/26 - 11/22/26
 
-**Tasks:** make presentation with team, record video with team, get advisor feedback with team, start on assignment 14 (due in Week 15), fill out advisor_feedback.md, finish run_sheet.md, put video and slides on sheets
+**Tasks:** Make presentation with team for A12/13, record video with team, get advisor feedback with team, start on assignment 14 (due in Week 15), fill out advisor_feedback.md, finish run_sheet.md, put video and slides on sheets
 
 **Decisions:** Not really any this week, besides being receptive to the feedback. We mostly are reviewing a lot of our past decisions. 
 
@@ -46,7 +46,7 @@ In total I dedicated about 46 hours on various senior design assignments. The fi
 
 (Note: Created on 11/19)
 
-**Tasks:** Contributions to the ethics statement - privacy summary, security summary, and self audit. Also got started on the powerpoint and the run sheet for assignments 12 and 13. 
+**Tasks:** Contributions to the A11 ethics statement - privacy summary, security summary, and self audit. Also got started on the powerpoint and the run sheet for assignments 12 and 13. 
 
 **Decisions:** None really, all of these were reiterating what we've already done. 
 
@@ -63,9 +63,9 @@ In total I dedicated about 46 hours on various senior design assignments. The fi
 
 (Note: Created on 11/19)
 
-**Tasks:** none this week
+**Tasks:** None this week
 
-**Decisions:** only as it pertained to the test plan, mostly small ones
+**Decisions:** Only as it pertained to the test plan, mostly small ones
 
 **Hours:** 0
 
@@ -78,7 +78,7 @@ In total I dedicated about 46 hours on various senior design assignments. The fi
 
 (Note: Created on 11/19)
 
-**Tasks:** Finalized task list, got started on test plan (mostly the test cases)
+**Tasks:** Finalized task list A8, got started on A10 test plan (mostly the test cases)
 
 **Decisions:** Most of my decisions this week were the small decisions when doing the test plan, in terms of how to break up the tests.
 
@@ -95,7 +95,7 @@ In total I dedicated about 46 hours on various senior design assignments. The fi
 
 (Note: Created on 11/19)
 
-**Tasks:** assignment 8
+**Tasks:** Assignment 8 Task list, meeting with Aurisano
 
 **Decisions:** I do assignment 8, and other two work on A9 together. For the task list, many small decisions and inferences were made in regards to how to go about development of the project, such as what the tasks are, what to do first, what the milestones were, roughly when we should be testing, etc.
 
@@ -110,7 +110,7 @@ In total I dedicated about 46 hours on various senior design assignments. The fi
 
 (Note: Created on 11/19)
 
-**Tasks:** D2 - external components, edge cases, and design rationale. Also retrieved peer review
+**Tasks:** Assignment 7 D2 - external components, edge cases, and design rationale. Also retrieved peer review for A7
 
 **Decisions:** Our big decisions were in the design rationale - Python backend, React frontend, TensorFlow ML framework, Azure as possible cloud deployment, web application architecture, and MediaPipe to process landmarks. And also what the results processing and return feedback interfaces were. 
 
@@ -127,7 +127,7 @@ In total I dedicated about 46 hours on various senior design assignments. The fi
 
 (Note: Created on 11/18)
 
-**Tasks:** system design meeting on 10/7/26, work on d1
+**Tasks:** System design meeting on 10/7/26, work on Assignment 6 D1 (ML Model mostly on my own)
 
 **Decisions:** From the meeting, we decided we should simplify our diagram because a lot of the components were too similar. From D1, I (with some input) fleshed out the ML model - we will probably find a pretrained model online somewhere. We will also probably implement it as a background service in Python. 
 
@@ -143,7 +143,7 @@ In total I dedicated about 46 hours on various senior design assignments. The fi
 
 (Note: Created on 11/18)
 
-**Tasks:** Work on high-level system design d0. I was in charge of the interface table. 
+**Tasks:** Work on Assignment 5 high-level system design d0. I was in charge of the interface table. 
 
 **Decisions:** Our biggest one was the draft of our system architecture components. We also did the interface specifications, dataflow diagram, and architecture pattern, and decision log. 
 
@@ -159,7 +159,7 @@ In total I dedicated about 46 hours on various senior design assignments. The fi
 
 (Note: Created on 11/18)
 
-**Tasks:** I introduced myself to Aurisano on 9/23
+**Tasks:** I introduced myself to Aurisano on 9/23 (Braden handled A4)
 
 **Decisions:** None
 
@@ -176,9 +176,9 @@ In total I dedicated about 46 hours on various senior design assignments. The fi
 
 (Note: Created on 11/18)
 
-**Tasks:** individual constraints essay, copy team contract to github, start design notebook for 9/9 meeting notes 
+**Tasks:** Finish Assignment 3 individual constraints essay, copy team contract to github, start design notebook for 9/9 meeting notes 
 
-**Decisions:** aurisano agreed to our team contract and to be our advisor
+**Decisions:** Aurisano agreed to our team contract and to be our advisor
 
 **Hours:** 2
 
@@ -192,7 +192,7 @@ In total I dedicated about 46 hours on various senior design assignments. The fi
 
 (Note: Created on 11/18)
 
-**Tasks:** Idea generation meeting, team contract draft (in Word), advisor brainstorming
+**Tasks:** Idea generation meeting, start Assignment 3 team contract draft (in Word) and advisor brainstorming
 
 **Decisions:** We go with ASL to Text translator idea, We reach out to Aurisano as our first choice for advisor. 
 
@@ -208,7 +208,7 @@ In total I dedicated about 46 hours on various senior design assignments. The fi
 
 (Note: Created on 11/18)
 
-**Tasks:** Professional biography, repository created, start project_description.md
+**Tasks:** Assignment 1 Professional biography, repository created, start Assignment 2 project_description.md
 
 **Decisions:** Recruit Braden in class, include him on the idea generation task
 
@@ -222,9 +222,9 @@ In total I dedicated about 46 hours on various senior design assignments. The fi
 
 (Note: Created on 11/18)
 
-**Tasks:** Created a discussion board post to find a team, ,eet Isaac, join his team, and communicate with him about how to go about idea generation  
+**Tasks:** Created a discussion board post to find a team, meet Isaac, join his team, and communicate with him about how to go about idea generation  
 
-**Decisions:** Each of us create ideas separately, then next week we exchange and evaluate / follow-up about our ideas  
+**Decisions:** For idea generation, each of us create ideas separately, then next week we exchange and evaluate / follow-up about our ideas  
 
 **Hours:** 2  
 
