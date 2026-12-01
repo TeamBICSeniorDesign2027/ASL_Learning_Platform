@@ -184,7 +184,7 @@ Economic - The scope of this project necessitates spending as little as possible
 
 # PPT Slideshow
 
-TODO
+[Senior Design Final Presentation (PDF)](/presentation/senior_design_final_pres.pdf)
 
 # Self-Assessment Essay
 
@@ -198,7 +198,8 @@ TODO
 
 ### Isaac
 
-TODO
+Isaac has experience with JavaScript, React, Python, C/C++, and Java from University courses and Co-Ops at Leonardo DRS and Missionary TECH Team, and is pursuing a B.S. and M.Eng. in Computer Science through UC.
+
 
 ### Connor
 
@@ -217,7 +218,7 @@ There have been no expenses to date, nor donated items.
 
 TODO - meeting notes
 
-TODO - evidence of everyone contributing 45 hours 
+See individual design notebooks for evidence of individual hours.
 
 ### Links and References
  - [GitHub](https://github.com/TeamBICSeniorDesign2027/ASL_Learning_Platform)
