@@ -194,7 +194,14 @@ TODO
 
 ### Isaac
 
-TODO
+The way our team made decisions and divided work felt somewhat amorphous this semester. Most of our work this term focused on meeting the goals laid out in each assignment for the design of our project. We rarely formally divided up the work; instead, each person to work on the assignment focused on a piece, leaving a fair amount for the others. There were times when we divided the work more intentionally, but this was often based on constraints with our schedules. I think this approach was helpful because it let us each work at our own pace while being conscious to do a relatively even amount of work. In terms of making decisions, the big decisions happened in meetings, although we only needed to hold a few of these throughout the semester. It was good to create space to communicate when we needed it without wasting time by being overly regimented with how we scheduled meetings and made decisions.
+
+There were some downsides to these approaches, however. The lack of intentionality created some confusion and the possibility for doubled work. In fact, there were times where the lack of proper division of work caused me to waste time working on the same thing at the same time as someone else. After this happened, I tried to be more conscious of letting my team members know when I started working on something rather than after I had finished.
+
+Throughout this semester, I think I learned how to better work on open-ended projects. Part of the senior design experience is crafting, designing, building around your own, unique idea. Because of this, no lecture or assignment prompt could ever completely guide me on what to do next. I needed to make many of my own decisions. At first, this level of independence was a struggle. I am so used to being told exactly what to do since most classroom settings have strict prompts for assignments and projects. Over time, I learned how to be more adaptable. I realized that most of the prompts we were given in this course were intentionally vague to allow us space to customize each goal to fit our own project. The further our project came, I felt more confident and immersed in our design and started to feel more at ease when making decisions because I had learned to ideate with our project’s goal as the focus rather than an assignment prompt.
+
+I am particularly proud of the high-level design work I did for the ‘Results Processing’ component of our application. Because our application flows in a pipeline, part of the design of this component was thinking about how to connect it with the components on either end. I wasn’t just designing an algorithm for the component; I had to design a functioning piece of a broader application. The component that I designed flows clearly between its connected pieces. There are some elements of this component that I remain unsure of, however. Some of our high-level design feels theoretical. We made plenty of assumptions in the design process that can only be confirmed in implementation. There is a possibility that some pieces of our design will need to be edited later if those assumptions are proved wrong. If I could go back, I would have liked to have decided on a specific ML model and training dataset earlier in the design process, because that decision was so critical for the rest of the design.
+
 
 ### Connor
 
@@ -372,29 +379,30 @@ See individual design notebooks for evidence of individual hours.
 
 | Task | Braden | Isaac | Connor |
 | ---------- | ------ | ----- | ------ | 
-| Reach out to Form Team | TODO | TODO | 2 |
-| Assignment 1 - Professional Bio | TODO | TODO | 2 |
-| Idea Generation Meeting 9/9/26 | TODO | TODO | 2 |
-| Assignment 2 - Team Formation/Project Description | TODO | TODO | 2 |
-| Assignment 3 - Advisor/Constraints Essay | TODO | TODO | 2 |
-| Assignment 4 - User Stories | TODO | TODO | 0 |
-| Assignment 5 - D0 | TODO | TODO | 3 |
-| Assignment 6 - D1 | TODO | TODO | 6 |
-| System Design Meeting 10/7/26 | TODO | TODO | 2 |
-| Assignment 7 - D2 + Peer Review | TODO | TODO | 4 |
-| Assignment 8 - Task List | TODO | TODO | 8 |
-| Meeting with Aurisano 10/21/26 | TODO | TODO | 1 |
-| Assignment 9 - Req Doc / Tech Spec | TODO | TODO | 0 |
-| Assignment 10 - Test Plan | TODO | TODO | 2 |
-| Assignment 11 - Ethics Statement | TODO | TODO | 4 |
-| Assignment 12/13 - Presentation | TODO | TODO | 5 |
-| Present to Advisor Meeting - 11/18/26 | TODO | TODO | 1 |
-| Assignment 15 - Advisor Feedback | TODO | TODO | 0 |  
+| Reach out to Form Team | TODO | 1 | 2 |
+| Assignment 1 - Professional Bio | TODO | 2 | 2 |
+| Idea Generation Meeting 9/9/26 | TODO | 3 | 2 |
+| Assignment 2 - Team Formation/Project Description | TODO | 2 | 2 |
+| Assignment 3 - Advisor/Constraints Essay | TODO | 3 | 2 |
+| Assignment 4 - User Stories | TODO | 0 | 0 |
+| Assignment 5 - D0 | TODO | 6 | 3 |
+| Assignment 6 - D1 | TODO | 0 | 6 |
+| System Design Meeting 10/7/26 | TODO | 3 | 2 |
+| Assignment 7 - D2 + Peer Review | TODO | 5 | 4 |
+| Assignment 8 - Task List | TODO | 0 | 8 |
+| Meeting with Aurisano 10/21/26 | TODO | 1 | 1 |
+| Assignment 9 - Req Doc / Tech Spec | TODO | 4 | 0 |
+| Assignment 10 - Test Plan | TODO | 3 | 2 |
+| Assignment 11 - Ethics Statement | TODO | 2 | 4 |
+| Assignment 12/13 - Presentation | TODO | 4 | 5 |
+| Present to Advisor Meeting - 11/18/26 | TODO | 1 | 1 |
+| Assignment 15 - Advisor Feedback | TODO | 0 | 0 |  
+| Fingerspelling Model Research | 0 | 5 | 0 |
 
 
 
 **Braden Total:**        
-**Isaac Total:**       
+**Isaac Total:** 45 hours      
 **Connor Total:** 46 Hours
 
 ### Links and References
