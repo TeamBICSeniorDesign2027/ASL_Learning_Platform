@@ -190,7 +190,14 @@ Economic - The scope of this project necessitates spending as little as possible
 
 ### Braden
 
-TODO
+For our team, dividing the work was largely taking on about a third of a given assignment to help the team where you can. This informal, modular approach worked well for our schedules, especially during heavy weeks. During some other weeks and assignments, we would take a more formal approach to dividing up the work. By working on pieces independently, we kept the project moving. 
+
+For making decisions, we relied on a few infrequent but highly productive meetings to align our visions while using our group chat for smaller, day-to-day clarifications. Something to change moving into next semester could be transitioning to a prioritized Scrum-style task backlog. Having a list of tasks and having the other members review before closing out a design phase will keep us aligned.
+
+I think I have made great growth this semester. The part that was always tough before this project was how to structurally start from the idea to get it capable of being ready to program. Throughout this semester especially when working on the assignments I felt more confident in drafting the designs and having everything prepared to feel ready to code it.
+
+I am most proud of my work on the visual feedback loop. Fleshing out the payloads to support real-time UI feedback and best help the user made the idea of our app feel real and functional. One decision I would make differently would be deciding on when needs to happen for the ML model earlier. There was some time spent on if there is an open-source model that can be external or if one needs to be created. This is something that could completely shift around the project. The least certain part of our design is that some of it feels like it runs on a couple assumptions. If the assumptions are wrong, then we might have to tweak around some of the design. 
+
 
 ### Isaac
 
@@ -379,29 +386,29 @@ See individual design notebooks for evidence of individual hours.
 
 | Task | Braden | Isaac | Connor |
 | ---------- | ------ | ----- | ------ | 
-| Reach out to Form Team | TODO | 1 | 2 |
-| Assignment 1 - Professional Bio | TODO | 2 | 2 |
-| Idea Generation Meeting 9/9/26 | TODO | 3 | 2 |
-| Assignment 2 - Team Formation/Project Description | TODO | 2 | 2 |
-| Assignment 3 - Advisor/Constraints Essay | TODO | 3 | 2 |
-| Assignment 4 - User Stories | TODO | 0 | 0 |
-| Assignment 5 - D0 | TODO | 6 | 3 |
-| Assignment 6 - D1 | TODO | 0 | 6 |
-| System Design Meeting 10/7/26 | TODO | 3 | 2 |
-| Assignment 7 - D2 + Peer Review | TODO | 5 | 4 |
-| Assignment 8 - Task List | TODO | 0 | 8 |
-| Meeting with Aurisano 10/21/26 | TODO | 1 | 1 |
-| Assignment 9 - Req Doc / Tech Spec | TODO | 4 | 0 |
-| Assignment 10 - Test Plan | TODO | 3 | 2 |
-| Assignment 11 - Ethics Statement | TODO | 2 | 4 |
-| Assignment 12/13 - Presentation | TODO | 4 | 5 |
-| Present to Advisor Meeting - 11/18/26 | TODO | 1 | 1 |
-| Assignment 15 - Advisor Feedback | TODO | 0 | 0 |  
+| Reach out to Form Team | 1 | 1 | 2 |
+| Assignment 1 - Professional Bio | 2 | 2 | 2 |
+| Idea Generation Meeting 9/9/26 | 2 | 3 | 2 |
+| Assignment 2 - Team Formation/Project Description | 3 | 2 | 2 |
+| Assignment 3 - Advisor/Constraints Essay | 3 | 3 | 2 |
+| Assignment 4 - User Stories | 4 | 0 | 0 |
+| Assignment 5 - D0 | 6 | 6 | 3 |
+| Assignment 6 - D1 | 0 | 0 | 6 |
+| System Design Meeting 10/7/26 | 2 | 3 | 2 |
+| Assignment 7 - D2 + Peer Review | 6 | 5 | 4 |
+| Assignment 8 - Task List | 0 | 0 | 8 |
+| Meeting with Aurisano 10/21/26 | 1 | 1 | 1 |
+| Assignment 9 - Req Doc / Tech Spec | 5 | 4 | 0 |
+| Assignment 10 - Test Plan | 4 | 3 | 2 |
+| Assignment 11 - Ethics Statement | 1 | 2 | 4 |
+| Assignment 12/13 - Presentation | 4 | 4 | 5 |
+| Present to Advisor Meeting - 11/18/26 | 1 | 1 | 1 |
+| Assignment 15 - Advisor Feedback | 0 | 0 | 0 |  
 | Fingerspelling Model Research | 0 | 5 | 0 |
 
 
 
-**Braden Total:**        
+**Braden Total:** 45 hours        
 **Isaac Total:** 45 hours      
 **Connor Total:** 46 Hours
 
